@@ -17,6 +17,8 @@ from pathlib import Path
 
 import openpyxl
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).resolve().parent.parent
 XLSX = ROOT / "data" / "macmap_tariffs.xlsx"
 OUT = ROOT / "src" / "data" / "tariffs-eu.json"
